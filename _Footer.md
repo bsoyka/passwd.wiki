@@ -1,0 +1,1 @@
+[`passwd`](https://github.com/bsoyka/passwd) is licensed under the [MIT License](https://github.com/bsoyka/passwd/blob/master/LICENSE) and made by [these awesome people](https://github.com/bsoyka/passwd/blob/master/README.md#contributors-).
