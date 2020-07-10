@@ -9,6 +9,10 @@ The constructor takes in various keyword arguments, which are listed [above](#ar
 
 Its `check` method takes in a `str` and returns a `bool` representing if the input meets all the requirements.
 
+---
+
+To check that a password has at least 8 characters with at least 2 being digits:
+
 ```py
 >>> checker = passwd.PasswordRequirements(min_length=8, min_digits=2)
 >>> checker.check("password123")
