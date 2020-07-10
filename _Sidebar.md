@@ -1,8 +1,8 @@
-[[check_password]]
-
-[[PasswordGenerator]]
-
-[[PasswordRequirements]]
+* **[[check_password]]**
+* **[[PasswordGenerator]]**
+  * [[Arguments|PasswordGenerator#arguments]]
+* **[[PasswordRequirements]]**
+  * [[Arguments|PasswordRequirements#arguments]]
 
 ---
 
